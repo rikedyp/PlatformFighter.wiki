@@ -3,6 +3,7 @@ Welcome to the PlatformFighter wiki!
 ## CONTENTS
 - [Overview](#overview)
 - [Quickstart](#quickstart)
+- [Development](#development)
 
 ### Overview
 PlatformFighter is intended as a simplistic clone of TowerFall / Smash Bros style fighters  
@@ -15,3 +16,10 @@ Graphics surreptitiously sourced from the Open Sourcerer
  - DezrasDragons https://opengameart.org/users/dezrasdragons
 
 ### Quickstart
+- Release binaries in the release folder
+- Latest development binaries by date in dev/bin
+- Made with Godot version 3.1.dev (GLES2 for 2D)
+
+### Development
+- Design.md is a comprehensive description of the project
+- Current github project Version 1.0 | https://github.com/rikedyp/PlatformFighter/projects
