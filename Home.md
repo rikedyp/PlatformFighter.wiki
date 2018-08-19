@@ -18,7 +18,7 @@ Graphics surreptitiously sourced from the Open Sourcerer
 ### Quickstart
 - Release binaries in the release folder
 - Latest development binaries by date in dev/bin
-- Made with Godot version 3.1.dev (GLES2 for 2D)
+- Made with Godot version Godot version 3.0.6.stable.official.8314054
 
 ### Development
 - Design.md is a comprehensive description of the project
