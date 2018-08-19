@@ -18,8 +18,8 @@ Graphics surreptitiously sourced from the Open Sourcerer
 ### Quickstart
 - Release binaries in the release folder
 - Latest development binaries by date in dev/bin
-- Made with Godot version Godot version 3.0.6.stable.official.8314054
+- Made with Godot version 3.0.6.stable.official.8314054
 
 ### Development
 - Design.md is a comprehensive description of the project
-- Current github project Version 1.0 | https://github.com/rikedyp/PlatformFighter/projects
+- Current github project Version 0.1 | https://github.com/rikedyp/PlatformFighter/projects
